@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#182a2b">
+  <meta name="description" content="Маленькое рождественское место, где каждый день тебя ждёт что-то приятное.">
+  <title>Наше маленькое Рождество</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Marck+Script&family=Playfair+Display:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="snow" aria-hidden="true"></div>
+  <header class="top">
+    <div class="top-mark"><span class="star">✦</span> OUR LITTLE CHRISTMAS <span class="star">✦</span></div>
+    <div class="top-line"></div>
+  </header>
+
+  <main>
+    <section class="intro">
+      <p class="eyebrow">ДЛЯ ТЕБЯ — С ЛЮБОВЬЮ</p>
+      <h1>Наше маленькое <em>Рождество</em></h1>
+      <p class="subtitle">Маленькое место, где каждый день тебя ждёт что-то приятное.</p>
+      <div class="date-pill"><span class="pulse"></span><span id="todayLabel">Загружаем волшебство…</span></div>
+    </section>
+
+    <section class="scene" aria-label="Пряничный домик с 24 окошками">
+      <div class="moon"></div>
+      <div class="twinkle t1">✦</div><div class="twinkle t2">✧</div><div class="twinkle t3">✦</div>
+      <div class="pine pine-left"><i></i><i></i><i></i><b></b></div>
+      <div class="pine pine-right"><i></i><i></i><i></i><b></b></div>
+      <div class="lantern lantern-left"><span></span></div>
+      <div class="lantern lantern-right"><span></span></div>
+      <div class="ginger-person person-left"><span class="icing">••</span><b>⌣</b><i></i><i></i></div>
+      <div class="ginger-person person-right"><span class="icing">••</span><b>⌣</b><i></i><i></i></div>
+
+      <div class="house-wrap">
+        <div class="chimney"><span class="chimney-snow"></span><i></i><i></i></div>
+        <div class="roof">
+          <div class="roof-cap"></div>
+          <div class="roof-icing"></div>
+          <div class="roof-pattern">❄　✧　❄　✧　❄</div>
+          <div class="roof-candy candy-a"></div><div class="roof-candy candy-b"></div>
+        </div>
+        <div class="house">
+          <div class="icing-line icing-top"></div>
+          <div class="gable">
+            <div class="gable-star">✦</div><div class="gable-swirl">❧</div>
+          </div>
+          <div class="balcony"><span></span><span></span><span></span><span></span><span></span></div>
+          <div class="window-grid" id="windowGrid" aria-label="Окошки календаря"></div>
+          <div class="front-door"><div class="door-heart">♥</div><div class="door-knob"></div><div class="door-step"></div></div>
+          <div class="candy-cane cane-left"></div><div class="candy-cane cane-right"></div>
+          <div class="icing-drip drip-left"></div><div class="icing-drip drip-right"></div>
+          <div class="foundation"></div>
+        </div>
+      </div>
+      <div class="snowbank"></div>
+      <div class="ground-sparkle">✧　·　✦　·　✧　·　✦　·　✧</div>
+    </section>
+
+    <section class="legend">
+      <span><i class="legend-dot available"></i> Уже можно открыть</span>
+      <span><i class="legend-dot locked"></i> Скоро откроется</span>
+      <span><i class="legend-dot opened"></i> Уже прочитано</span>
+    </section>
+    <p class="hint" id="hintText">Каждый день домик приготовил для тебя маленький сюрприз.</p>
+  </main>
+
+  <footer>Сделано с теплом и щепоткой корицы <span>♥</span></footer>
+
+  <div class="modal" id="noteModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close></div>
+    <article class="note-card" role="dialog" aria-modal="true" aria-labelledby="noteTitle">
+      <button class="close" type="button" aria-label="Закрыть" data-close>×</button>
+      <div class="note-top">✦ ОТКРЫТОЕ ОКОШКО ✦</div>
+      <div class="note-number" id="noteNumber">01</div>
+      <div class="note-divider"><span>❧</span></div>
+      <h2 id="noteTitle">Маленькая записка</h2>
+      <p id="noteMessage"></p>
+      <div class="note-sign">Крепко-крепко обнимаю <span>♥</span></div>
+      <button class="back-button" type="button" data-close>Вернуться в домик</button>
+    </article>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
