@@ -4,7 +4,7 @@
  Часовой пояс: GMT-8
 */
 
-const START_DATE = "2026-12-24";
+const START_DATE = "2026-12-20";
 const UTC_OFFSET_MINUTES = -480;
 
 const NOTES = [
